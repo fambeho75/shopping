@@ -1,197 +1,199 @@
 {
- "week": "2026-W50",
+ "week": "2026-W51",
  "meals": [
   {
    "day": "Måndag",
-   "name": "Fläskfilé med champinjonsås och kokt potatis",
+   "name": "Krämig kycklingpasta med broccoli (+1 matlåda)",
    "recipe": {
-    "time": "30 min",
+    "time": "25 min",
     "servings": 2,
     "ingredients": [
-     "325 g fläskfilé (halva filén, resten fryses)",
-     "500 g potatis",
-     "250 g champinjoner",
+     "400 g kycklingminutfilé",
+     "450 g färsk pasta (2 förp)",
+     "1 broccoli (250 g)",
      "1 gul lök",
-     "2,5 dl matgrädde",
-     "1 tsk kalvfond eller ½ buljongtärning",
-     "1 msk raps- och smörolja",
-     "salt, svartpeppar",
-     "bladpersilja"
+     "2 vitlöksklyftor",
+     "2,5 dl grädde",
+     "½ citron",
+     "1 msk smör",
+     "salt och svartpeppar"
     ],
     "steps": [
-     "Koka potatisen i saltat vatten ca 20 min.",
-     "Skär fläskfilén i 2 cm tjocka medaljonger, salta och peppra.",
-     "Bryn medaljongerna i oljan 2–3 min per sida, lägg åt sidan.",
-     "Fräs skivade champinjoner och hackad lök i samma panna.",
-     "Häll i grädde och fond, låt puttra 3 min.",
-     "Lägg tillbaka köttet och låt sjuda 3–4 min tills det är genomstekt.",
-     "Strö över persilja och servera med potatisen."
+     "Koka upp rikligt med saltat vatten till pastan.",
+     "Strimla kycklingen och stek i smör på hög värme, salta och peppra.",
+     "Tillsätt hackad lök och vitlök, fräs 2 min.",
+     "Häll i grädden och låt sjuda 5 min, smaka av med citron.",
+     "Koka pastan och broccolibuketterna tillsammans i 3–4 min.",
+     "Vänd ner pasta och broccoli i såsen. Lägg 1 portion i matlåda."
     ]
    }
   },
   {
    "day": "Tisdag",
-   "name": "Krämig laxsoppa med purjolök och potatis",
+   "name": "Ugnsbakad torsk med äggsås och dillpotatis",
    "recipe": {
     "time": "30 min",
     "servings": 2,
     "ingredients": [
-     "300 g ojämna laxbitar",
-     "400 g potatis",
-     "1 purjolök",
-     "1 morot",
-     "6 dl vatten",
-     "1 fiskbuljongtärning",
-     "2,5 dl matgrädde",
-     "1 msk smör",
-     "2 msk hackad dill (fryst)",
-     "salt, vitpeppar",
-     "limpa till"
+     "400 g stillahavstorsk (tinad)",
+     "600 g potatis",
+     "2 ägg",
+     "25 g smör",
+     "2 msk vetemjöl",
+     "4 dl mjölk",
+     "1 knippe dill",
+     "½ citron",
+     "salt och vitpeppar"
     ],
     "steps": [
-     "Skala och tärna potatis, skiva morot och purjolök.",
-     "Fräs purjo och morot i smöret 2–3 min.",
-     "Tillsätt potatis, vatten och buljong, koka ca 12 min.",
-     "Häll i grädden och låt koka upp.",
-     "Lägg i laxen i bitar och sjud 4–5 min tills den är klar.",
-     "Smaka av med salt, peppar och dill. Servera med limpa."
+     "Sätt ugnen på 200 °C och koka potatisen.",
+     "Lägg torsken i smord form, salta, pressa över citron och baka 15–20 min.",
+     "Koka äggen 8 min, kyl och hacka.",
+     "Smält smöret, vispa i mjölet och späd med mjölken. Sjud 5 min.",
+     "Rör ner äggen och smaka av med salt och vitpeppar.",
+     "Servera med potatis och rikligt med hackad dill."
     ]
    }
   },
   {
    "day": "Onsdag",
-   "name": "Pasta bolognese med fusilli (dubbel sats, 2 matlådor)",
+   "name": "Kebabwraps med vitlökssås och fetaost",
    "recipe": {
-    "time": "30 min",
-    "servings": 4,
+    "time": "20 min",
+    "servings": 2,
     "ingredients": [
-     "500 g blandfärs",
-     "1 gul lök",
-     "2 vitlöksklyftor",
-     "1 morot",
-     "2 burkar finkrossade tomater (2×400 g)",
-     "2 msk tomatpuré",
-     "1 tsk oregano",
-     "1 buljongtärning",
-     "400 g fusilli",
-     "riven ost",
-     "salt, svartpeppar"
+     "275 g kebabkött",
+     "4 fullkornstortillas",
+     "2 dl naturell yoghurt",
+     "1 vitlöksklyfta",
+     "½ gurka",
+     "2 tomater",
+     "1 påse sallad (65 g)",
+     "½ rödlök",
+     "65 g salladsost",
+     "salt"
     ],
     "steps": [
-     "Finhacka lök och vitlök, riv moroten.",
-     "Bryn färsen i en stor kastrull, tillsätt lök, vitlök och morot.",
-     "Rör ner tomatpuré, krossade tomater, oregano och smulad buljong.",
-     "Låt puttra under lock 15 min, smaka av med salt och peppar.",
-     "Koka pastan enligt förpackningen.",
-     "Servera med riven ost och lägg 2 portioner i matlådor."
+     "Rör ihop yoghurt, pressad vitlök och en nypa salt till vitlökssås.",
+     "Strimla gurka, tomat, rödlök och sallad.",
+     "Stek kebabköttet krispigt i torr panna, 4–5 min.",
+     "Värm tortillorna snabbt i pannan.",
+     "Fyll med sallad, kebab, smulad fetaost och sås, och rulla ihop."
     ]
    }
   },
   {
    "day": "Torsdag",
-   "name": "Kycklingwok med äggnudlar och grönsaker (+1 matlåda)",
+   "name": "Falukorv Stroganoff med ris (+2 matlådor)",
    "recipe": {
     "time": "25 min",
-    "servings": 3,
+    "servings": 2,
     "ingredients": [
-     "700 g kycklinginnerfilé",
-     "250 g äggnudlar",
-     "400 g frysta wokgrönsaker",
-     "2 vitlöksklyftor",
-     "1 bit färsk ingefära (2 cm)",
-     "4 msk japansk soja",
-     "2 msk sweet chilisås",
-     "1 msk raps- och smörolja",
-     "salladslök (valfritt)"
+     "600 g falukorv",
+     "1 gul lök",
+     "2 msk tomatpuré",
+     "1 msk senap",
+     "1,5 dl grädde",
+     "1 dl vatten",
+     "3 dl ris",
+     "2 morötter (råkost)",
+     "1 msk smör"
     ],
     "steps": [
-     "Koka nudlarna enligt förpackningen, spola med kallt vatten.",
-     "Skär kycklingen i bitar och stek i het olja 5–6 min.",
-     "Tillsätt riven vitlök, ingefära och wokgrönsakerna, woka 3–4 min.",
-     "Rör ner soja och sweet chili.",
-     "Vänd ner nudlarna och värm igenom.",
-     "Toppa med salladslök och lägg 1 portion i matlåda."
+     "Koka riset enligt förpackningen.",
+     "Skär falukorven i strimlor och lök i skivor.",
+     "Bryn korv och lök i smör, 5 min.",
+     "Rör ner tomatpuré och senap, häll i grädde och vatten.",
+     "Sjud 5 min och smaka av.",
+     "Servera med ris och riven morot. Lägg 2 portioner i matlådor."
     ]
    }
   },
   {
    "day": "Fredag",
-   "name": "Tacos med blandfärs och tillbehör",
+   "name": "Kycklingquesadillas med guacamole",
    "recipe": {
     "time": "25 min",
     "servings": 2,
     "ingredients": [
-     "500 g blandfärs",
-     "1 påse tacokrydda",
-     "1 dl vatten",
-     "8 fullkornstortillas",
-     "1 paprika",
+     "200 g kycklingminutfilé",
+     "4 fullkornstortillas",
+     "250 g mozzarella (2 förp)",
+     "1 röd paprika",
+     "1 burk majs (ca 140 g)",
+     "2 avokado",
      "1 tomat",
-     "½ gurka",
-     "¼ isbergssallad",
-     "1 dl gräddfil",
-     "riven ost",
-     "salsa"
+     "½ citron",
+     "1 knippe koriander",
+     "1 tsk spiskummin, 1 tsk paprikapulver",
+     "salt"
     ],
     "steps": [
-     "Bryn färsen i en stekpanna.",
-     "Rör ner tacokrydda och vatten, låt puttra 5 min.",
-     "Skär paprika, tomat, gurka och sallad.",
-     "Värm tortillorna i torr panna eller ugn.",
-     "Duka fram allt och fyll tortillorna vid bordet."
+     "Strimla kycklingen, krydda med spiskummin, paprikapulver och salt, och stek klar.",
+     "Mosa avokado med citron, salt, hackad tomat och koriander.",
+     "Strimla paprikan och riv eller skiva mozzarellan.",
+     "Fyll halva tortillan med kyckling, paprika, majs och ost, och vik ihop.",
+     "Stek i torr panna 2–3 min per sida tills osten smält.",
+     "Skär i trianglar och servera med guacamole."
     ]
    }
   },
   {
    "day": "Lördag",
-   "name": "Kassler med rotmos och senapssås (+1 matlåda)",
+   "name": "Wiener Schnitzel (kalv) med Kartoffelsalat",
    "recipe": {
     "time": "35 min",
-    "servings": 3,
+    "servings": 2,
     "ingredients": [
-     "ca 750 g kassler",
-     "500 g kålrot",
-     "400 g potatis",
-     "1 dl mjölk",
-     "1 msk smör",
-     "2 dl matgrädde",
-     "1,5 msk dijonsenap",
-     "salt, vitpeppar, muskot"
+     "350 g kalvschnitzel",
+     "600 g potatis",
+     "1 ägg",
+     "1 dl vetemjöl",
+     "1,5 dl ströbröd",
+     "50 g smör",
+     "½ rödlök",
+     "2 dl buljong",
+     "2 msk vinäger",
+     "3 msk rapsolja",
+     "½ gurka",
+     "2 dl gröna ärter",
+     "1 msk kapris",
+     "½ citron"
     ],
     "steps": [
-     "Skala och tärna kålrot och potatis, koka i saltat vatten ca 20 min.",
-     "Skär kasslern i 1 cm skivor.",
-     "Stek skivorna i lite smör 1–2 min per sida.",
-     "Koka upp grädde och senap i samma panna, smaka av.",
-     "Mosa kålrot och potatis med mjölk och smör, krydda med salt och muskot.",
-     "Servera och lägg 1 portion i matlåda."
+     "Koka potatisen, skiva den varm och vänd med hackad rödlök, varm buljong, vinäger och olja. Låt dra.",
+     "Banka schnitzlarna tunna, salta och peppra.",
+     "Vänd dem i mjöl, uppvispat ägg och ströbröd.",
+     "Stek i smör på medelhög värme, 2–3 min per sida.",
+     "Koka ärterna och vänd ner tunt skivad gurka i potatissalladen.",
+     "Servera med citronklyftor och kapris."
     ]
    }
   },
   {
    "day": "Söndag",
-   "name": "Krautpfanne – grillkorv med vitkål, bacon och potatis",
+   "name": "Röd räkcurry med kokosmjölk och broccoli",
    "recipe": {
-    "time": "30 min",
+    "time": "25 min",
     "servings": 2,
     "ingredients": [
-     "400 g grillkorv",
-     "140 g bacon (1 pkt ur 3-packet)",
-     "500 g vitkål",
-     "500 g potatis",
-     "1 gul lök",
-     "1 tsk hel kummin",
-     "1 msk vitvinsvinäger eller äppelcidervinäger",
-     "salt, svartpeppar",
-     "senap till"
+     "300 g skalade räkor (tinade)",
+     "5 dl kokosmjölk (2 burkar à 250 ml)",
+     "2 msk röd currypasta",
+     "1 broccoli (250 g)",
+     "1 röd paprika",
+     "2 vitlöksklyftor",
+     "2,5 dl ris",
+     "½ citron",
+     "koriander"
     ],
     "steps": [
-     "Tärna potatisen och förkoka 8 min, häll av.",
-     "Strimla vitkål och skiva löken.",
-     "Stek bacon och korvbitar i en stor panna, lyft upp.",
-     "Stek potatisen gyllene i fettet.",
-     "Tillsätt vitkål, lök och kummin, stek 8–10 min tills kålen är mjuk.",
-     "Vänd tillbaka korv och bacon, smaka av med vinäger, salt och peppar. Servera med senap."
+     "Koka riset.",
+     "Fräs currypasta och vitlök i lite olja, 1 min.",
+     "Häll i kokosmjölken och låt koka upp.",
+     "Lägg i broccoli och strimlad paprika, sjud 4 min.",
+     "Vänd ner räkorna och värm bara igenom.",
+     "Smaka av med citron och toppa med koriander."
     ]
    }
   }
@@ -201,47 +203,31 @@
    "name": "Frukt och grönt",
    "items": [
     {
-     "name": "Ekologisk potatis 900 g",
-     "qty": "3 påsar"
+     "name": "Potatis",
+     "qty": "2 kg"
     },
     {
-     "name": "Champinjoner 250 g",
-     "qty": "1 ask"
-    },
-    {
-     "name": "Purjolök",
-     "qty": "1 st"
-    },
-    {
-     "name": "Vitkål",
-     "qty": "ca 500 g"
-    },
-    {
-     "name": "Kålrot",
-     "qty": "ca 500 g"
+     "name": "Broccoli 250 g",
+     "qty": "2 st"
     },
     {
      "name": "Gul lök",
-     "qty": "4 st"
-    },
-    {
-     "name": "Vitlök",
-     "qty": "1 huvud"
-    },
-    {
-     "name": "Morötter",
      "qty": "3 st"
     },
     {
-     "name": "Färsk ingefära",
-     "qty": "1 bit"
-    },
-    {
-     "name": "Paprika",
+     "name": "Vitlök",
      "qty": "1 st"
     },
     {
-     "name": "Tomat",
+     "name": "Röd paprika",
+     "qty": "2 st"
+    },
+    {
+     "name": "Tomater",
+     "qty": "3 st"
+    },
+    {
+     "name": "Rödlök",
      "qty": "1 st"
     },
     {
@@ -249,12 +235,28 @@
      "qty": "1 st"
     },
     {
-     "name": "Isbergssallad",
+     "name": "Avokado",
+     "qty": "2 st"
+    },
+    {
+     "name": "Citroner",
+     "qty": "3 st"
+    },
+    {
+     "name": "Färsk dill",
      "qty": "1 st"
     },
     {
-     "name": "Bladpersilja",
-     "qty": "1 kruka"
+     "name": "Färsk koriander",
+     "qty": "1 st"
+    },
+    {
+     "name": "Ekologisk sallad 65 g",
+     "qty": "1 st"
+    },
+    {
+     "name": "Morötter 1 kg",
+     "qty": "1 påse"
     }
    ]
   },
@@ -262,12 +264,8 @@
    "name": "Bröd",
    "items": [
     {
-     "name": "Pågenlimpan",
+     "name": "Skogaholmslimpa 775 g",
      "qty": "1 st"
-    },
-    {
-     "name": "Tortilla fullkorn 8-pack",
-     "qty": "2 pkt"
     }
    ]
   },
@@ -275,31 +273,19 @@
    "name": "Kött",
    "items": [
     {
-     "name": "Färsk fläskfilé",
-     "qty": "ca 650 g"
+     "name": "Kycklingminutfilé Kronfågel 550–600 g",
+     "qty": "1 förp"
     },
     {
-     "name": "Blandfärs",
-     "qty": "ca 1 kg"
+     "name": "Kalvschnitzel Prime 350 g",
+     "qty": "1 förp"
     },
     {
-     "name": "Kycklinginnerfilé",
-     "qty": "700 g"
+     "name": "Kebab Jojjen 275 g",
+     "qty": "1 förp"
     },
     {
-     "name": "Kassler",
-     "qty": "ca 750 g"
-    },
-    {
-     "name": "Ojämna laxbitar",
-     "qty": "300 g"
-    },
-    {
-     "name": "Grillkorv",
-     "qty": "400 g"
-    },
-    {
-     "name": "Skivat bacon 3-pack",
+     "name": "Falukorv Scan 800 g",
      "qty": "1 st"
     }
    ]
@@ -308,24 +294,36 @@
    "name": "Mejeri",
    "items": [
     {
-     "name": "Matgrädde 5 dl",
-     "qty": "3 st"
+     "name": "Grädde 5 dl",
+     "qty": "1 st"
     },
     {
-     "name": "Gräddfil",
-     "qty": "2 dl"
+     "name": "Ägg 10-pack",
+     "qty": "1 st"
     },
     {
-     "name": "Riven ost",
-     "qty": "1 påse"
+     "name": "Mild naturell yoghurt 1 kg",
+     "qty": "1 st"
     },
     {
-     "name": "Smör",
-     "qty": "om slut"
+     "name": "Mozzarella 125 g",
+     "qty": "2 st"
+    },
+    {
+     "name": "Salladsost Greco 130 g",
+     "qty": "1 st"
+    },
+    {
+     "name": "Färsk pasta Garant 200–250 g",
+     "qty": "2 st"
     },
     {
      "name": "Mjölk",
-     "qty": "om slut"
+     "qty": "1 l"
+    },
+    {
+     "name": "Smör",
+     "qty": "1 paket (om slut)"
     }
    ]
   },
@@ -333,12 +331,16 @@
    "name": "Frys",
    "items": [
     {
-     "name": "Wokgrönsaker",
-     "qty": "400 g"
+     "name": "Stillahavstorsk Royal Greenland 400 g",
+     "qty": "1 förp"
     },
     {
-     "name": "Hackad dill",
-     "qty": "1 pkt"
+     "name": "Stora skalade ishavsräkor 300 g",
+     "qty": "1 förp"
+    },
+    {
+     "name": "Gröna ärter",
+     "qty": "1 påse"
     }
    ]
   },
@@ -346,56 +348,48 @@
    "name": "Skafferi",
    "items": [
     {
-     "name": "Finkrossade tomater Mutti 4-pack",
+     "name": "Fullkornstortilla Garant 8-pack",
+     "qty": "2 förp"
+    },
+    {
+     "name": "Ekologiskt ris Garant 500 g",
+     "qty": "2 st"
+    },
+    {
+     "name": "Kokosmjölk Santa Maria 250 ml",
+     "qty": "2 st"
+    },
+    {
+     "name": "Röd currypasta",
      "qty": "1 st"
-    },
-    {
-     "name": "Fusilli/penne Barilla 1 kg",
-     "qty": "1 st"
-    },
-    {
-     "name": "Äggnudlar",
-     "qty": "2 pkt"
-    },
-    {
-     "name": "Dijonsenap",
-     "qty": "1 st"
-    },
-    {
-     "name": "Tacokrydda",
-     "qty": "1 påse"
-    },
-    {
-     "name": "Salsa",
-     "qty": "1 burk"
     },
     {
      "name": "Tomatpuré",
      "qty": "1 tub"
     },
     {
-     "name": "Fiskbuljong",
-     "qty": "1 pkt"
+     "name": "Majs, burk",
+     "qty": "1 st"
     },
     {
-     "name": "Kalvfond eller buljong",
-     "qty": "om slut"
+     "name": "Ekologiskt ströbröd 400 g",
+     "qty": "1 st"
     },
     {
-     "name": "Japansk soja",
-     "qty": "om slut"
+     "name": "Kapris Zeta",
+     "qty": "1 st"
     },
     {
-     "name": "Sweet chilisås",
-     "qty": "om slut"
+     "name": "Buljongtärningar Knorr",
+     "qty": "2 förp"
     },
     {
-     "name": "Hel kummin",
-     "qty": "om slut"
+     "name": "Senap Johnny's 500 g",
+     "qty": "1 st"
     },
     {
-     "name": "Raps- och smörolja",
-     "qty": "om slut"
+     "name": "Vetemjöl Garant 2 kg",
+     "qty": "1 st (om slut)"
     }
    ]
   }
